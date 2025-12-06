@@ -1,0 +1,10 @@
+project_name: lazy-declutter
+short_description: "A simple Python script that automatically organizes my messy Desktop."
+author: Bhavishya
+language: python
+entrypoint: src/lazy_declutter.py
+tags:
+  - automation
+  - python
+  - productivity
+  - desktop-cleaner
